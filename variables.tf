@@ -33,6 +33,12 @@ variable "label_order" {
   default     = ["environment", "name"]
   description = "Label order, e.g. `name`,`application`."
 }
+variable "repository" {
+  type        = string
+  default     = "https://github.com/opsstation/terraform-aws-vpn"
+  description = "Terraform current module repo"
+}
+
 
 variable "managedby" {
   type        = string
